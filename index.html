@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>zryasha games</title>
+<meta name="description" content="Все мини-игры zryasha на одной странице. Заходи и тыкай! All my mini games in one place.">
+<meta name="theme-color" content="#6d4061">
+<meta property="og:type" content="website">
+<meta property="og:title" content="zryasha games">
+<meta property="og:description" content="Все мои мини-игры на одной странице. Заходи и тыкай!">
+<meta property="og:image" content="https://zryasha-games.github.io/img/share.jpg">
+<meta property="og:url" content="https://zryasha-games.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="img/star.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bg" aria-hidden="true"><i></i><i></i></div>
+<nav id="top"><a href="#top" data-t="home"></a><a href="#games" data-t="games"></a><a href="#random" class="lucky" data-t="lucky"></a><a href="#music" data-t="music"></a><a href="#covers" class="tosoon" data-t="soon"></a><button id="lang"><span>RU</span><span>EN</span></button></nav>
+<main>
+  <header><h1>zryasha games</h1><p data-t="sub"></p></header>
+  <div class="cols">
+    <section class="left">
+      <div class="o3" id="music"><h2>zryasha player</h2><div id="amp"></div></div>
+      <div class="o5 hello"><h2 data-t="hello"></h2><p data-t="helloText"></p>
+        <div class="links"><a href="#games" data-t="l1"></a><a href="#random" class="lucky" data-t="l2"></a><a href="#music" data-t="l3"></a><a href="#covers" class="tosoon" data-t="l4"></a></div></div>
+      <img class="o6 sea" src="img/sea.jpg" alt="">
+    </section>
+    <section class="right">
+      <div class="o1" id="games"><h2 data-t="all"></h2><div id="icons"></div></div>
+      <div class="o2" id="random"><div id="reels" aria-hidden="true"><div><div></div></div><div><div></div></div><div><div></div></div></div>
+        <div class="spin"><button id="spin"></button><p id="won" aria-live="polite"></p></div></div>
+      <div class="o4"><div class="lace"></div><div id="stars" aria-hidden="true"></div>
+        <div id="badges"><span data-t="b1"></span><span data-t="b2"></span><span data-t="b3"></span><button id="mist"></button><span>zryasha</span></div></div>
+      <div class="o4" id="covers"><h2 data-t="covers"></h2>
+        <div id="flow"></div>
+        <div id="info"><button id="prev" data-a="prev">◄</button><div><h3 id="name"></h3><p id="about"></p><a id="play" target="_blank" rel="noopener"></a></div><button id="next" data-a="next">►</button></div></div>
+    </section>
+  </div>
+</main>
+<footer>zryasha games ♥ 2026</footer>
+<script src="games.js"></script>
+<script src="player.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

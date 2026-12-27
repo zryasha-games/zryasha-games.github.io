@@ -1,0 +1,4 @@
+Фото фона перекрашены в розовый. Все под лицензией CC0:
+img/forest.jpg    Eric Li, https://unsplash.com/photos/Bkd2eSTq6Nk
+img/mountain.jpg  Rosan Harmens, https://unsplash.com/photos/TLJImI78VRg
+img/sea.jpg       Ryan McGilchrist, https://magdeleine.co/photo-ryan-mcgilchrist-n-897/
