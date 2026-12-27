@@ -1,8 +1,13 @@
 /* Всё, что меняется на сайте, лежит здесь.
    Новая игра: добавь строку, положи в img/ файлы ИМЯ-icon.png (ярлычок), ИМЯ-0.jpg (широкая обложка) и ИМЯ-sq.jpg (квадратная).
    link: адрес страницы игры на Playgama. Пустая строка значит «скоро».
-   fresh: true вешает на ярлычок метку «новая»; когда выйдет следующая игра, убери её здесь. */
+   fresh: true вешает на ярлычок метку «новая»; у старых игр её можно убрать. */
 const GAMES = [
+  { id: "lace", link: "https://playgama.ai/play/44ccdlgpcolfm5", fresh: true,
+    ru: ["Кружево",
+         "Туман уносит огоньки из леса, и маленькая паучиха ловит их кружевом. Проведи одну нитку вокруг всех огоньков и не разбуди мотыльков."],
+    en: ["Mistlace",
+         "The mist is carrying the little lights away, and a small spider lady catches them with lace. Loop one thread around every light and leave the moths asleep."] },
   { id: "tram", link: "https://playgama.ai/play/75mwtglgwql4i6", fresh: true,
     ru: ["Последний трамвай",
          "Последний трамвай уходит после полуночи, и живых в нём нет. Рассади призраков так, чтобы никто не обиделся на соседа."],
