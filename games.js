@@ -1,7 +1,13 @@
 /* Всё, что меняется на сайте, лежит здесь.
    Новая игра: добавь строку, положи в img/ файлы ИМЯ-icon.png (ярлычок), ИМЯ-0.jpg (широкая обложка) и ИМЯ-sq.jpg (квадратная).
-   link: адрес страницы игры на Playgama. Пустая строка значит «скоро». */
+   link: адрес страницы игры на Playgama. Пустая строка значит «скоро».
+   fresh: true вешает на ярлычок метку «новая»; когда выйдет следующая игра, убери её здесь. */
 const GAMES = [
+  { id: "tram", link: "https://playgama.ai/play/75mwtglgwql4i6", fresh: true,
+    ru: ["Последний трамвай",
+         "Последний трамвай уходит после полуночи, и живых в нём нет. Рассади призраков так, чтобы никто не обиделся на соседа."],
+    en: ["The Last Tram",
+         "The last tram leaves after midnight, and nobody on board is alive. Seat every ghost next to someone they can stand."] },
   { id: "cat", link: "https://playgama.ai/play/tmiwtp7x7x3aiu",
     ru: ["Кот сквозь этажи",
          "Голубь украл рыбу и улетел на крышу. У кота есть пружина в подвале, а над ним 30 потолков. Пробей их все."],
@@ -69,7 +75,7 @@ const TRACKS = [
 /* Все надписи сайта на двух языках. */
 const TEXT = {
   ru: {
-    home: "главная", games: "игры", lucky: "случайная игра", music: "музыка", soon: "скоро",
+    home: "главная", games: "игры", lucky: "случайная игра", music: "музыка", soon: "скоро", fresh: "новая",
     sub: "☆ мои мини-игры, заходи и тыкай ☆", all: "все игры", hello: "привет!",
     helloText: "тут живут все мои игры. нажми на любую, и откроется страница, где в неё можно поиграть.",
     l1: "все игры", l2: "случайная игра", l3: "музыка из игр", l4: "что скоро выйдет",
@@ -81,7 +87,7 @@ const TEXT = {
       soft: "МЯГКО", flat: "РОВНО", bass: "БАСЫ", water: "ПОД ВОДОЙ", mist: "ТУМАН", radio: "РАДИО", own: "СВОЙ", preset: "ПРЕСЕТ", volume: "ГРОМКОСТЬ", hi: "НАЖМИ PLAY ★ МУЗЫКА ИЗ МОИХ ИГР", fail: "МУЗЫКА НЕ ЗАГРУЗИЛАСЬ" },
   },
   en: {
-    home: "home", games: "games", lucky: "random game", music: "music", soon: "soon",
+    home: "home", games: "games", lucky: "random game", music: "music", soon: "soon", fresh: "new",
     sub: "☆ my mini games, come in and click around ☆", all: "all games", hello: "hello!",
     helloText: "all my games live here. click any of them and you will land on the page where you can play it.",
     l1: "all games", l2: "random game", l3: "music from the games", l4: "coming soon",

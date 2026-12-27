@@ -12,6 +12,7 @@ const icons = GAMES.map((g, i) => {
   const e = el(g.link ? 'a' : 'button', { className: 'ico' }, el('span', {}, img(g.id, 'icon.png')), el('b'));
   if (g.link) Object.assign(e, { href: g.link, target: '_blank', rel: 'noopener' });
   else { const s = el('em'); s.dataset.t = 'soon'; e.append(s); e.addEventListener('click', () => showCover(i)); }
+  if (g.fresh) { const s = el('em'); s.dataset.t = 'fresh'; e.append(s); }
   $('icons').append(e); return e;
 });
 // туман дышит: время от времени одна игра сама показывает свои цвета
@@ -24,7 +25,7 @@ function setMist(v) { mist = v; document.documentElement.classList.toggle('mist'
 $('mist').addEventListener('click', () => setMist(!mist));
 
 /* ---------- обложки ---------- */
-let cur = GAMES.findIndex(g => g.id === 'turtle');
+let cur = 0;
 const covers = GAMES.map((g, i) => { const b = el('button', {}, img(g.id, 'sq.jpg')); b.addEventListener('click', () => { if (moved) return; if (i !== cur) pick(i); else if (g.link) $('play').click(); }); $('flow').append(b); return b; });
 function pick(i) {
   cur = mod(i, GAMES.length); const g = GAMES[cur], n = GAMES.length;
